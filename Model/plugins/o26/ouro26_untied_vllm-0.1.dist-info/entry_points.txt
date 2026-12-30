@@ -1,0 +1,2 @@
+[vllm.general_plugins]
+register_ouro26_untied = ouro26_untied_vllm:register

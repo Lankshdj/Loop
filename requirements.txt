@@ -1,0 +1,3 @@
+# Default: Ouro 801 training and Math-Verify scoring (cluster Python 3.10).
+# Separate runtime profiles for other models and inference are under Config/environments/.
+-r Config/environments/train-ouro-and-score.txt

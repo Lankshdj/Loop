@@ -1,0 +1,39 @@
+{
+  "base": {
+    "tag": "o14",
+    "max_num_seqs": 10,
+    "max_num_batched_tokens": 2048,
+    "gpu_mem": 0.96,
+    "prefix_cache": false,
+    "backend": "FLASHINFER",
+    "kv_cache_dtype": "fp8_e4m3",
+    "block_size": 64,
+    "graphs": [1, 2, 4, 8, 12],
+    "async_scheduling": true
+  },
+  "shared": {
+    "tag": "o14",
+    "max_num_seqs": 10,
+    "max_num_batched_tokens": 2048,
+    "gpu_mem": 0.96,
+    "prefix_cache": false,
+    "backend": "FLASHINFER",
+    "kv_cache_dtype": "fp8_e4m3",
+    "block_size": 64,
+    "graphs": [1, 2, 4, 8, 12],
+    "async_scheduling": true
+  },
+  "expanded": {
+    "tp": 1,
+    "seq": 9,
+    "bt": 2048,
+    "backend": "FLASHINFER",
+    "kv_cache_dtype": "fp8_e4m3",
+    "block_size": 64,
+    "mem": 0.96,
+    "prefix_cache": false,
+    "graphs": [1, 2, 4, 8, 10],
+    "async_scheduling": true
+  },
+  "aime26_context": 33619
+}

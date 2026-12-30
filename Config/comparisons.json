@@ -1,0 +1,74 @@
+{
+  "aliases": {
+    "nb_shared": "nb_shared",
+    "nb_expanded": "nb_expanded",
+    "ink_shared": "ink_ra_sh_ep5",
+    "ink_expanded": "ink_ra_exp_ep5",
+    "o14_shared": "o14_shared",
+    "o14_expanded": "o14_expanded_norm",
+    "o26_shared": "o26_shared",
+    "o26_expanded": "o26_expanded_norm",
+    "q4_orig": "q3_original",
+    "q4_loopres": "q3_loopres",
+    "q4_lgrowth": "q3_loopres_growth",
+    "q35_orig": "q35_original",
+    "q35_loopres": "q35_loopres",
+    "q35_lgrowth": "q35_loopres_growth",
+    "q35_glm54": "q35_glm54",
+    "q35_ggrowth": "q35_glm54_growth"
+  },
+  "pairs": {
+    "Nanbeige: Shared -> Expanded": [
+      "nb_shared",
+      "nb_expanded"
+    ],
+    "Inkling: Shared -> Expanded": [
+      "ink_shared",
+      "ink_expanded"
+    ],
+    "Ouro-1.4B: Shared -> Expanded": [
+      "o14_shared",
+      "o14_expanded"
+    ],
+    "Ouro-2.6B: Shared -> Expanded": [
+      "o26_shared",
+      "o26_expanded"
+    ],
+    "Qwen3-4B: Orig -> LoopRes Shared": [
+      "q4_orig",
+      "q4_loopres"
+    ],
+    "Qwen3-4B: LoopRes Shared -> Growth": [
+      "q4_loopres",
+      "q4_lgrowth"
+    ],
+    "Qwen3-4B: Orig -> LoopRes Growth": [
+      "q4_orig",
+      "q4_lgrowth"
+    ],
+    "Qwen3.5-2B: Orig -> LoopRes Shared": [
+      "q35_orig",
+      "q35_loopres"
+    ],
+    "Qwen3.5-2B: LoopRes Shared -> Growth": [
+      "q35_loopres",
+      "q35_lgrowth"
+    ],
+    "Qwen3.5-2B: Orig -> LoopRes Growth": [
+      "q35_orig",
+      "q35_lgrowth"
+    ],
+    "Qwen3.5-2B: Orig -> GLM-5.4 Shared": [
+      "q35_orig",
+      "q35_glm54"
+    ],
+    "Qwen3.5-2B: GLM-5.4 Shared -> Growth": [
+      "q35_glm54",
+      "q35_ggrowth"
+    ],
+    "Qwen3.5-2B: Orig -> GLM-5.4 Growth": [
+      "q35_orig",
+      "q35_ggrowth"
+    ]
+  }
+}

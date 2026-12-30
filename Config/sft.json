@@ -1,0 +1,7 @@
+{
+  "peak_lr": 4e-05,
+  "min_lr_rate": 0.1,
+  "warmup_steps": 10,
+  "eval_steps": 50,
+  "save_steps": 100
+}

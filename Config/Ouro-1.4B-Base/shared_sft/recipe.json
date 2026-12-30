@@ -1,0 +1,11 @@
+{
+  "model": "Ouro-1.4B-Base",
+  "mode": "shared",
+  "tag": "o14",
+  "world_size": 16,
+  "micro": 2,
+  "backend": "segmented_sdpa",
+  "ffn": 0,
+  "variant": "s2g4c0bw2",
+  "group": 4
+}

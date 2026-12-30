@@ -1,0 +1,11 @@
+{
+  "model": "Ouro-2.6B-Base",
+  "mode": "expanded",
+  "tag": "o26",
+  "world_size": 32,
+  "micro": 1,
+  "backend": "native_varlen",
+  "ffn": 4096,
+  "variant": "n1g4c4",
+  "group": 4
+}

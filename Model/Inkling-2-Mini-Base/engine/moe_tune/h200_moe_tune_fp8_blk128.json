@@ -1,0 +1,106 @@
+{
+  "1": {
+    "best_ms": 0.0928,
+    "moe_48l_ms": 4.46,
+    "moe_48l_tps_ceiling": 224.4,
+    "config": {
+      "BLOCK_SIZE_M": 16,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 8,
+      "num_warps": 8,
+      "num_stages": 3
+    }
+  },
+  "8": {
+    "best_ms": 0.1428,
+    "moe_48l_ms": 6.85,
+    "moe_48l_tps_ceiling": 1167.3,
+    "config": {
+      "BLOCK_SIZE_M": 16,
+      "BLOCK_SIZE_N": 64,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 4,
+      "num_warps": 4,
+      "num_stages": 4
+    }
+  },
+  "32": {
+    "best_ms": 0.267,
+    "moe_48l_ms": 12.82,
+    "moe_48l_tps_ceiling": 2496.5,
+    "config": {
+      "BLOCK_SIZE_M": 16,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 8,
+      "num_warps": 4,
+      "num_stages": 3
+    }
+  },
+  "64": {
+    "best_ms": 0.2839,
+    "moe_48l_ms": 13.63,
+    "moe_48l_tps_ceiling": 4695.9,
+    "config": {
+      "BLOCK_SIZE_M": 16,
+      "BLOCK_SIZE_N": 64,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 8,
+      "num_warps": 4,
+      "num_stages": 3
+    }
+  },
+  "128": {
+    "best_ms": 0.2958,
+    "moe_48l_ms": 14.2,
+    "moe_48l_tps_ceiling": 9015.8,
+    "config": {
+      "BLOCK_SIZE_M": 16,
+      "BLOCK_SIZE_N": 64,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 4,
+      "num_warps": 4,
+      "num_stages": 3
+    }
+  },
+  "256": {
+    "best_ms": 0.3197,
+    "moe_48l_ms": 15.34,
+    "moe_48l_tps_ceiling": 16683.3,
+    "config": {
+      "BLOCK_SIZE_M": 32,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 4,
+      "num_warps": 4,
+      "num_stages": 3
+    }
+  },
+  "384": {
+    "best_ms": 0.3333,
+    "moe_48l_ms": 16.0,
+    "moe_48l_tps_ceiling": 24003.8,
+    "config": {
+      "BLOCK_SIZE_M": 32,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 4,
+      "num_warps": 4,
+      "num_stages": 3
+    }
+  },
+  "512": {
+    "best_ms": 0.3793,
+    "moe_48l_ms": 18.21,
+    "moe_48l_tps_ceiling": 28122.3,
+    "config": {
+      "BLOCK_SIZE_M": 32,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 1,
+      "num_warps": 4,
+      "num_stages": 3
+    }
+  }
+}

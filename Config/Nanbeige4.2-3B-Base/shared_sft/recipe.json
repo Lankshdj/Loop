@@ -1,0 +1,11 @@
+{
+  "model": "Nanbeige4.2-3B-Base",
+  "mode": "shared",
+  "tag": "nb",
+  "world_size": 16,
+  "micro": 2,
+  "backend": "varlen",
+  "ffn": 4096,
+  "variant": "m2-varlen-f4096",
+  "group": 4
+}

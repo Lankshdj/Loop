@@ -1,0 +1,128 @@
+{
+  "1": {
+    "default_ms": 0.2093,
+    "best_ms": 0.1887,
+    "speedup": 1.109,
+    "moe_48l_tps_ceiling": 110.4,
+    "config": {
+      "BLOCK_SIZE_M": 16,
+      "BLOCK_SIZE_N": 64,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 1,
+      "num_warps": 4,
+      "num_stages": 4
+    }
+  },
+  "4": {
+    "default_ms": 0.2047,
+    "best_ms": 0.1997,
+    "speedup": 1.025,
+    "moe_48l_tps_ceiling": 417.3,
+    "config": {
+      "BLOCK_SIZE_M": 16,
+      "BLOCK_SIZE_N": 64,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 1,
+      "num_warps": 4,
+      "num_stages": 4
+    }
+  },
+  "8": {
+    "default_ms": 0.2351,
+    "best_ms": 0.2287,
+    "speedup": 1.028,
+    "moe_48l_tps_ceiling": 728.8,
+    "config": {
+      "BLOCK_SIZE_M": 16,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 1,
+      "num_warps": 4,
+      "num_stages": 3
+    }
+  },
+  "16": {
+    "default_ms": 0.2814,
+    "best_ms": 0.278,
+    "speedup": 1.012,
+    "moe_48l_tps_ceiling": 1198.9,
+    "config": {
+      "BLOCK_SIZE_M": 16,
+      "BLOCK_SIZE_N": 32,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 1,
+      "num_warps": 4,
+      "num_stages": 4
+    }
+  },
+  "32": {
+    "default_ms": 0.3472,
+    "best_ms": 0.3302,
+    "speedup": 1.052,
+    "moe_48l_tps_ceiling": 2019.2,
+    "config": {
+      "BLOCK_SIZE_M": 16,
+      "BLOCK_SIZE_N": 64,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 1,
+      "num_warps": 4,
+      "num_stages": 3
+    }
+  },
+  "64": {
+    "default_ms": 0.372,
+    "best_ms": 0.3708,
+    "speedup": 1.003,
+    "moe_48l_tps_ceiling": 3596.3,
+    "config": {
+      "BLOCK_SIZE_M": 32,
+      "BLOCK_SIZE_N": 64,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 8,
+      "num_warps": 4,
+      "num_stages": 3
+    }
+  },
+  "128": {
+    "default_ms": 0.4008,
+    "best_ms": 0.3863,
+    "speedup": 1.038,
+    "moe_48l_tps_ceiling": 6902.7,
+    "config": {
+      "BLOCK_SIZE_M": 32,
+      "BLOCK_SIZE_N": 64,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 8,
+      "num_warps": 4,
+      "num_stages": 3
+    }
+  },
+  "256": {
+    "default_ms": 0.4525,
+    "best_ms": 0.4128,
+    "speedup": 1.096,
+    "moe_48l_tps_ceiling": 12919.4,
+    "config": {
+      "BLOCK_SIZE_M": 32,
+      "BLOCK_SIZE_N": 64,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 8,
+      "num_warps": 4,
+      "num_stages": 3
+    }
+  },
+  "512": {
+    "default_ms": 0.4805,
+    "best_ms": 0.4568,
+    "speedup": 1.052,
+    "moe_48l_tps_ceiling": 23349.2,
+    "config": {
+      "BLOCK_SIZE_M": 64,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 8,
+      "num_warps": 4,
+      "num_stages": 3
+    }
+  }
+}

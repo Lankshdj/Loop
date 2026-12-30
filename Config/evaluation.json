@@ -1,0 +1,30 @@
+{
+  "max_new_tokens": 32768,
+  "temperature": 1.0,
+  "top_p": 0.7,
+  "top_k": "disabled",
+  "prompt_style": "train_exact",
+  "prompt_templates": {
+    "chatml": "Config/prompts/chatml_prompt.json",
+    "nanbeige": "Config/prompts/nanbeige_prompt.json",
+    "inkling": "Config/prompts/inkling_prompt.json"
+  },
+  "benchmarks": {
+    "aime26": 960,
+    "hmmt_feb_2025": 960,
+    "hmmt_nov_2025": 960,
+    "hmmt_feb_2026": 1056,
+    "imo": 3200,
+    "diamond": 1584
+  },
+  "total_cases": 8720,
+  "max_new_tokens_policy": "32768 generated tokens",
+  "seed_formula": "42 + 100*q + repeat",
+  "known_missing": {
+    "o26_shared": [
+      "diamond|187|5",
+      "diamond|187|6",
+      "diamond|187|7"
+    ]
+  }
+}

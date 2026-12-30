@@ -1,0 +1,24 @@
+{
+  "prompt_family": "inkling",
+  "prompt_style": "train_exact",
+  "base": {
+    "engine": "r5_continuous_batch",
+    "precision": "w8",
+    "kv_dtype": "int8",
+    "batch_size": 36
+  },
+  "shared": {
+    "engine": "r5_continuous_batch",
+    "precision": "w8",
+    "kv_dtype": "int8",
+    "batch_size": 36,
+    "default_ckpt_rel": "Checkpoints/runs/Inkling-2-Mini-Base/recipe_a/shared/full/ep5-2045"
+  },
+  "expanded": {
+    "engine": "r5_continuous_batch",
+    "precision": "w8",
+    "kv_dtype": "int8",
+    "batch_size": 24,
+    "default_ckpt_rel": "Checkpoints/runs/Inkling-2-Mini-Base/recipe_a/expanded/full/ep5-2045"
+  }
+}

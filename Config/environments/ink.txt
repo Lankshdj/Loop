@@ -1,0 +1,11 @@
+# Reference Python package versions for Inkling-2-Mini-Base training and inference.
+torch==2.11.0
+transformers==5.25.0
+accelerate==1.16.0
+numpy==2.5.5
+tokenizers==0.23.3
+jinja2==3.1.6
+triton==3.6.0
+fla-core==0.6.0
+flash-linear-attention==0.6.0
+tilelang==0.1.9

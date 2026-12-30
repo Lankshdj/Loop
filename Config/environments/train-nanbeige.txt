@@ -1,0 +1,2 @@
+-r train-ouro-and-score.txt
+sentencepiece==0.2.2

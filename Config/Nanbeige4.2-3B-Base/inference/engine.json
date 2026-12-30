@@ -1,0 +1,23 @@
+{
+  "base": {
+    "seq": 64,
+    "bt": 8192,
+    "mem": 0.95,
+    "eager": false,
+    "backend": "FLASH_ATTN"
+  },
+  "shared": {
+    "seq": 64,
+    "bt": 8192,
+    "mem": 0.95,
+    "eager": false,
+    "backend": "FLASH_ATTN"
+  },
+  "expanded": {
+    "seq": 64,
+    "bt": 8192,
+    "mem": 0.95,
+    "eager": false,
+    "backend": "FLASH_ATTN"
+  }
+}
