@@ -1,6 +1,7 @@
 # Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?
 
 [![arXiv](https://img.shields.io/badge/arXiv-2612.45939-b31b1b.svg)](https://arxiv.org/abs/2612.45939)
+[![Project Page](https://img.shields.io/badge/Project%20Page-Loop--CoT-0f62fe.svg)](https://lankshdj.github.io/Loop/)
 [![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-16%20Weights-ffd21e.svg)](https://huggingface.co/collections/chenxiaoyang893/loop-cot-arxiv-261245939-6b35bd9e05a9804ccafae3ab)
 
 Official code repository for **Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?**.
