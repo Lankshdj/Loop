@@ -1,21 +1,26 @@
 # Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?
 
 [![arXiv](https://img.shields.io/badge/arXiv-2612.45939-b31b1b.svg)](https://arxiv.org/abs/2612.45939)
+[![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-16%20Weights-ffd21e.svg)](https://huggingface.co/collections/chenxiaoyang893/loop-cot-arxiv-261245939-6b35bd9e05a9804ccafae3ab)
 
 Official code repository for **Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?**.
 
-We conduct a controlled long-CoT supervised fine-tuning (SFT) study across six open-weight base models (16 fine-tuned models and 4 zero-shot looped bases) and six reasoning benchmarks (8,720 trajectories per model) to disentangle **parameter reuse** from **per-token compute scaling**. This repository is a code-only release covering model conversion, data preparation, training, evaluation, grading, and statistical analysis.
+We conduct a controlled long-CoT supervised fine-tuning (SFT) study across six open-weight base models (16 fine-tuned models and 4 zero-shot looped bases) and six reasoning benchmarks (8,720 trajectories per model) to disentangle **parameter reuse** from **per-token compute scaling**. This repository provides the full code for model conversion, data preparation, training, evaluation, grading, and statistical analysis, and all **16 fine-tuned SFT checkpoints** are hosted in our [Hugging Face Collection](https://huggingface.co/collections/chenxiaoyang893/loop-cot-arxiv-261245939-6b35bd9e05a9804ccafae3ab).
 
-## Models Covered
+## Models & Released Weights
 
-| Method | Backbone | Variants | Effective Layers | SFT Checkpoint |
+All **16 controlled long-CoT SFT checkpoints** (BF16 `safetensors`, with Inkling MoE converted bit-exact from Automodel DCP) are hosted on Hugging Face in our [Loop-CoT Collection](https://huggingface.co/collections/chenxiaoyang893/loop-cot-arxiv-261245939-6b35bd9e05a9804ccafae3ab):
+
+| Method | Backbone | Effective Layers | SFT Step | Released Checkpoints (Hugging Face) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Method 1** *(Unrolling)* | `Nanbeige4.2-3B-Base` | Base, Shared, Expanded | `22 × 2` (44) | Step 525 (Epoch 5) |
-| **Method 1** *(Unrolling)* | `Inkling-2-Mini-Base` | Base, Shared, Expanded | `6 + 12 × 3 + 6` (48) | Step 2,045 (Epoch 5) |
-| **Method 1** *(Unrolling)* | `Ouro-1.4B-Base` | Base, Shared, Expanded | `24 × 4` (96) | Step 525 (Epoch 5) |
-| **Method 1** *(Unrolling)* | `Ouro-2.6B-Base` | Base, Shared, Expanded | `48 × 4` (192) | Step 525 (Epoch 5) |
-| **Method 2** *(Retrofitting)* | `Qwen3-4B-Base` | Vanilla, LoopRes Shared / Growth | `9 + 18 × 3 + 9` (72) | Step 525 (Epoch 5) |
-| **Method 2** *(Retrofitting)* | `Qwen3.5-2B-Base` | Vanilla, LoopRes / GLM-style Shared & Growth | 48 / 33 | Step 525 (Epoch 5) |
+| **Method 1** *(Unrolling)* | `Nanbeige4.2-3B-Base` | `22 × 2` (44) | 525 (Ep 5) | [Shared](https://huggingface.co/chenxiaoyang893/Loop-CoT-Nanbeige4.2-3B-Shared) · [Expanded](https://huggingface.co/chenxiaoyang893/Loop-CoT-Nanbeige4.2-3B-Expanded) |
+| **Method 1** *(Unrolling)* | `Inkling-2-Mini-Base` | `6 + 12 × 3 + 6` (48) | 2,045 (Ep 5) | [Shared](https://huggingface.co/chenxiaoyang893/Loop-CoT-Inkling-2-Mini-Shared) · [Expanded](https://huggingface.co/chenxiaoyang893/Loop-CoT-Inkling-2-Mini-Expanded) |
+| **Method 1** *(Unrolling)* | `Ouro-1.4B-Base` | `24 × 4` (96) | 525 (Ep 5) | [Shared](https://huggingface.co/chenxiaoyang893/Loop-CoT-Ouro-1.4B-Shared) · [Expanded](https://huggingface.co/chenxiaoyang893/Loop-CoT-Ouro-1.4B-Expanded) |
+| **Method 1** *(Unrolling)* | `Ouro-2.6B-Base` | `48 × 4` (192) | 525 (Ep 5) | [Shared](https://huggingface.co/chenxiaoyang893/Loop-CoT-Ouro-2.6B-Shared) · [Expanded](https://huggingface.co/chenxiaoyang893/Loop-CoT-Ouro-2.6B-Expanded) |
+| **Method 2** *(Retrofitting)* | `Qwen3-4B-Base` | `9 + 18 × 3 + 9` (72) | 525 (Ep 5) | [Vanilla](https://huggingface.co/chenxiaoyang893/Loop-CoT-Qwen3-4B-Vanilla) · [LoopRes Shared](https://huggingface.co/chenxiaoyang893/Loop-CoT-Qwen3-4B-LoopRes-Shared) · [LoopRes Growth](https://huggingface.co/chenxiaoyang893/Loop-CoT-Qwen3-4B-LoopRes-Growth) |
+| **Method 2** *(Retrofitting)* | `Qwen3.5-2B-Base` | 48 / 33 | 525 (Ep 5) | [Vanilla](https://huggingface.co/chenxiaoyang893/Loop-CoT-Qwen3.5-2B-Vanilla) · [LoopRes Shared](https://huggingface.co/chenxiaoyang893/Loop-CoT-Qwen3.5-2B-LoopRes-Shared) · [LoopRes Growth](https://huggingface.co/chenxiaoyang893/Loop-CoT-Qwen3.5-2B-LoopRes-Growth) · [GLM-5.4 Shared](https://huggingface.co/chenxiaoyang893/Loop-CoT-Qwen3.5-2B-GLM5.4-Shared) · [GLM-5.4 Growth](https://huggingface.co/chenxiaoyang893/Loop-CoT-Qwen3.5-2B-GLM5.4-Growth) |
+
+*The 4 zero-shot looped bases (`Nanbeige4.2-3B-Base`, `Inkling-2-Mini-Base`, `Ouro-1.4B-Base`, `Ouro-2.6B-Base`) are evaluated directly from their upstream releases.*
 
 ## Repository Structure
 
